@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<declare-styleable name="CustomRadialMenu">
+    <attr name="menuColor" format="color" />
+    <attr name="numberOfItems" format="integer" />
+</declare-styleable>
+</resources>
